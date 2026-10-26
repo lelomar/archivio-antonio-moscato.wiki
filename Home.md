@@ -5,6 +5,7 @@ Benvenuto nella documentazione di **Movimento operaio – La pagina di Antonio M
 🔗 **Archivio online:** https://lelomar.github.io/archivio-antonio-moscato/
 🔖 **DOI:** [10.5281/zenodo.23670900](https://doi.org/10.5281/zenodo.23670900)
 💾 **Copia di sicurezza su Internet Archive:** https://archive.org/details/archivio-antonio-moscato
+🧭 **Wikidata:** [Q141880166](https://www.wikidata.org/wiki/Q141880166) (archivio) · [Q3619928](https://www.wikidata.org/wiki/Q3619928) (Antonio Moscato)
 📖 **La storia del progetto:** [progetto.html](https://lelomar.github.io/archivio-antonio-moscato/progetto.html)
 
 Il sito originale, `antoniomoscato.altervista.org` (2009–2021), è stato disattivato dal servizio che lo ospitava. Nell'ottobre 2026, dopo la morte di Moscato, è stato ricostruito a partire dalle copie dell'Internet Archive come **archivio statico**: niente server, niente database, nessun tracciamento. Funziona online e da una chiavetta USB.
