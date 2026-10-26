@@ -4,6 +4,8 @@ Questi documenti erano scaricabili dal sito originale, nella sezione *I grandi n
 
 **Se ne hai una copia**, anche una bozza o una scansione: apri una [issue](https://github.com/lelomar/archivio-antonio-moscato/issues/new) allegando il file, oppure scrivi a **lelomar@gmail.com**. Il nome del file originale è l'indizio più utile per cercarli. Per integrarli nell'archivio: [[Aggiungere un documento ritrovato|Aggiungere-un-documento-ritrovato]].
 
+Ogni documento ha anche una **scheda su GitHub**, raccolte nella lavagna [Caccia ai documenti di Antonio Moscato](https://github.com/users/lelomar/projects/2): puoi commentare quella del documento che cerchi o allegarvi il file. [Vedi tutte le schede](https://github.com/lelomar/archivio-antonio-moscato/issues?q=label%3A%22documento+mancante%22).
+
 L'elenco sempre aggiornato è anche nella [pagina del progetto](https://lelomar.github.io/archivio-antonio-moscato/progetto.html#mancanti).
 
 ## 56 documenti mai salvati

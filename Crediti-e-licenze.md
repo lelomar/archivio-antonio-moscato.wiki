@@ -6,6 +6,9 @@ Recupero dall'Internet Archive, ricostruzione, cura, indici, testi di presentazi
 
 I testi appartengono ai loro autori e ai loro eredi: **Antonio Moscato** (Roma 1938 – 2026) e gli autori che il suo sito ha ospitato, tra cui Livio Maitan, Ernest Mandel, Pierre Broué, Guillermo Almeyra, Éric Toussaint, Claudio Katz.
 
+## Come citare l'archivio
+Lomartire, L. (2026). *Movimento operaio – La pagina di Antonio Moscato. Archivio ricostruito (2009-2021)*. Zenodo. https://doi.org/10.5281/zenodo.23670900
+
 ## Licenze
 | Componente | Cosa comprende | Licenza |
 | --- | --- | --- |

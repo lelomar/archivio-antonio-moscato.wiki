@@ -3,6 +3,8 @@
 Benvenuto nella documentazione di **Movimento operaio – La pagina di Antonio Moscato**, l'archivio ricostruito del sito di Antonio Moscato (Roma 1938 – 2026), storico del movimento operaio e docente all'università di Lecce.
 
 🔗 **Archivio online:** https://lelomar.github.io/archivio-antonio-moscato/
+🔖 **DOI:** [10.5281/zenodo.23670900](https://doi.org/10.5281/zenodo.23670900)
+💾 **Copia di sicurezza su Internet Archive:** https://archive.org/details/archivio-antonio-moscato
 📖 **La storia del progetto:** [progetto.html](https://lelomar.github.io/archivio-antonio-moscato/progetto.html)
 
 Il sito originale, `antoniomoscato.altervista.org` (2009–2021), è stato disattivato dal servizio che lo ospitava. Nell'ottobre 2026, dopo la morte di Moscato, è stato ricostruito a partire dalle copie dell'Internet Archive come **archivio statico**: niente server, niente database, nessun tracciamento. Funziona online e da una chiavetta USB.
@@ -20,7 +22,7 @@ Il sito originale, `antoniomoscato.altervista.org` (2009–2021), è stato disat
 - [[Domande frequenti|Domande-frequenti]]
 
 ## Per chi vuole aiutare
-- [[Documenti mancanti|Documenti-mancanti]] – i 56 testi da ritrovare e i 10 incompleti
+- [[Documenti mancanti|Documenti-mancanti]] – i 56 testi da ritrovare e i 10 incompleti · [lavagna della caccia ai documenti](https://github.com/users/lelomar/projects/2)
 - [[Aggiungere un documento ritrovato|Aggiungere-un-documento-ritrovato]]
 - [[Contribuire|Contribuire]]
 

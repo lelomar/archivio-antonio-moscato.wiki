@@ -20,4 +20,4 @@ Con GitHub Pages: **Settings → Pages → Custom domain**, poi un record `CNAME
 Copia la cartella su chiavetta, DVD o disco; indica di aprire `index.html`. Per le biblioteche è utile allegare il file `LEGGIMI.txt`.
 
 ## Deposito nell'Internet Archive
-Comprimi la cartella in ZIP e caricala su https://archive.org/create come oggetto a sé (collezione *Community Texts* o *Opensource Media*), con titolo, descrizione, autore e licenza. È la copia di sicurezza più durevole.
+Comprimi la cartella in ZIP e caricala su https://archive.org/create come oggetto a sé (collezione *Community Texts* o *Opensource Media*), con titolo, descrizione, autore e licenza. È la copia di sicurezza più durevole. La copia ufficiale è qui: https://archive.org/details/archivio-antonio-moscato

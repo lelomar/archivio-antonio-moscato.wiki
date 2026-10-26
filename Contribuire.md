@@ -5,6 +5,8 @@
 - Apri una [issue](https://github.com/lelomar/archivio-antonio-moscato/issues/new) con il titolo del documento e il file allegato (le issue accettano allegati fino a 25 MB), oppure
 - scrivi a **lelomar@gmail.com**.
 
+Ogni documento ha anche una **scheda su GitHub**, raccolte nella lavagna [Caccia ai documenti di Antonio Moscato](https://github.com/users/lelomar/projects/2): puoi commentare quella del documento che cerchi o allegarvi il file. [Vedi tutte le schede](https://github.com/lelomar/archivio-antonio-moscato/issues?q=label%3A%22documento+mancante%22).
+
 ## Hai trovato un errore?
 Un refuso, una data sbagliata, un testo nella rubrica sbagliata, due temi da unire, un link che non funziona: apri una [issue](https://github.com/lelomar/archivio-antonio-moscato/issues/new) indicando la pagina.
 
