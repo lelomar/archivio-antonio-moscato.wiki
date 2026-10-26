@@ -10,7 +10,7 @@ temi.html               indice dei temi            → temi/<slug>.html   (732 p
 anni.html               cronologia                 → anni/<anno>.html
 accadde-oggi.html       Accadde oggi
 cerca.html              ricerca a testo pieno
-articoli/<id>.html      un articolo per pagina      (2.940 pagine)
+articoli/<id>.html      un articolo per pagina      (2.928 pagine)
 categorie/c<id>.html    una pagina per rubrica
 documenti/
   index.html            I grandi nodi del Novecento

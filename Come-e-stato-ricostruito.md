@@ -47,3 +47,8 @@ Produce tutte le pagine, gli indici per la ricerca, le immagini di condivisione 
 Dopo ogni ricostruzione: controllo di tutti i link interni (zero rotti su circa 3.900 pagine) e test automatico della ricerca e delle pagine principali in un browser simulato (jsdom).
 
 Il lavoro tecnico è stato svolto da Leonardo Lomartire con l'assistenza di Claude (Anthropic).
+
+## 11. Revisione di qualità (26 ottobre 2026)
+Un controllo su tutti i testi ha portato a togliere **12 pagine**: 6 pagine di servizio del vecchio Joomla senza contenuto (ricerca interna, traduttori automatici, accesso, iscrizione alla newsletter) e 6 articoli pubblicati due volte con lo stesso testo. I vecchi indirizzi restano validi e rimandano alla pagina giusta. Sono stati eliminati anche i residui di formattazione di Word visibili nel testo e i pulsanti di condivisione copiati da altri siti. Gli articoli passano così da 2.940 a **2.928**.
+
+Contestualmente è stata migliorata l'accessibilità: link «Salta al contenuto», contorno visibile per la navigazione da tastiera, contrasto dei testi secondari portato oltre la soglia WCAG AA (4,5:1), lingua spagnola dichiarata sui 110 articoli in spagnolo, testo alternativo su tutte le immagini, annunci della ricerca per i lettori di schermo, rispetto dell'impostazione «riduci movimento».

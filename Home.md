@@ -11,7 +11,7 @@ Il sito originale, `antoniomoscato.altervista.org` (2009–2021), è stato disat
 
 | | |
 | --- | --- |
-| Articoli | 2.940 (2009–2021), in italiano e spagnolo |
+| Articoli | 2.928 (2009–2021), in italiano e spagnolo |
 | Documenti | 180 recuperati su 247 (*I grandi nodi del Novecento*) |
 | Temi | 732 |
 | Pagine | circa 3.900 |
