@@ -1,1 +1,39 @@
-Welcome to the archivio-antonio-moscato wiki!
+# Archivio Antonio Moscato – Wiki
+
+Benvenuto nella documentazione di **Movimento operaio – La pagina di Antonio Moscato**, l'archivio ricostruito del sito di Antonio Moscato (Roma 1938 – 2026), storico del movimento operaio e docente all'università di Lecce.
+
+🔗 **Archivio online:** https://lelomar.github.io/archivio-antonio-moscato/
+📖 **La storia del progetto:** [progetto.html](https://lelomar.github.io/archivio-antonio-moscato/progetto.html)
+
+Il sito originale, `antoniomoscato.altervista.org` (2009–2021), è stato disattivato dal servizio che lo ospitava. Nell'ottobre 2026, dopo la morte di Moscato, è stato ricostruito a partire dalle copie dell'Internet Archive come **archivio statico**: niente server, niente database, nessun tracciamento. Funziona online e da una chiavetta USB.
+
+| | |
+| --- | --- |
+| Articoli | 2.940 (2009–2021), in italiano e spagnolo |
+| Documenti | 180 recuperati su 247 (*I grandi nodi del Novecento*) |
+| Temi | 732 |
+| Pagine | circa 3.900 |
+| Peso | circa 170 MB |
+
+## Per chi consulta
+- [[Consultare l'archivio|Consultare-l-archivio]] – online, offline, su chiavetta; come usare la ricerca e Accadde oggi
+- [[Domande frequenti|Domande-frequenti]]
+
+## Per chi vuole aiutare
+- [[Documenti mancanti|Documenti-mancanti]] – i 56 testi da ritrovare e i 10 incompleti
+- [[Aggiungere un documento ritrovato|Aggiungere-un-documento-ritrovato]]
+- [[Contribuire|Contribuire]]
+
+## Per chi sviluppa
+- [[Struttura del progetto|Struttura-del-progetto]]
+- [[Come è stato ricostruito|Come-e-stato-ricostruito]] – la storia tecnica del recupero
+- [[Ricostruire da zero|Ricostruire-da-zero]] – la procedura completa, passo per passo
+- [[Modificare i contenuti|Modificare-i-contenuti]] – temi, testi, rubriche, grafica
+- [[Ricerca e formato dei dati|Ricerca-e-dati]]
+- [[SEO, condivisione e dati strutturati|SEO-e-condivisione]]
+- [[Pubblicare una propria copia|Pubblicare-una-copia]]
+
+## Crediti
+- [[Crediti e licenze|Crediti-e-licenze]]
+
+> Prima versione a cura di **Leonardo Lomartire**, ottobre 2026 · [lelomar.substack.com](https://lelomar.substack.com)

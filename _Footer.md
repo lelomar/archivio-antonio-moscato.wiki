@@ -1,0 +1,1 @@
+Archivio Antonio Moscato · prima versione a cura di [Leonardo Lomartire](https://lelomar.substack.com), ottobre 2026 · codice GPL-3.0 con attribuzione · cura CC BY-NC-SA 4.0 · [archivio online](https://lelomar.github.io/archivio-antonio-moscato/)
