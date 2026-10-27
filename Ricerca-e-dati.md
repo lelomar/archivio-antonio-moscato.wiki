@@ -41,7 +41,11 @@ Le pagine HTML non dipendono da questi file, tranne home (Accadde oggi, «un tes
 
 La cartella [`dati/`](https://github.com/lelomar/archivio-antonio-moscato/tree/main/dati) contiene tre strumenti per controllare l'archivio, rigenerati a ogni costruzione (`sviluppo/catalogo.py`, `sviluppo/integrita.py`, `sviluppo/confronto.py`).
 
-Il **catalogo** (`catalogo-articoli.csv`, `catalogo-documenti.csv`, `catalogo.json`, `catalogo-dc.xml`) descrive ogni testo e documento: titolo, autore, data, rubrica, lingua, temi, indirizzo originale e copia della Wayback Machine di provenienza; per i documenti anche lo stato di recupero.
+Il **catalogo** (`catalogo-articoli.csv`, `catalogo-documenti.csv`, `catalogo.json`, `catalogo-dc.xml`) descrive ogni testo e documento: titolo, autore, data, rubrica, lingua, temi, indirizzo originale e copia della Wayback Machine di provenienza; per i documenti anche lo stato di recupero. I campi `autore`, `nota_autore` e `attribuzione` (alta, media, presunta, verificata) dicono chi ha scritto il testo e con quale certezza; `data_scrittura` riporta la data di scrittura quando il testo dichiara di essere più vecchio della pubblicazione.
+
+Il **vocabolario dei temi** (`vocabolario-temi.csv`, `.json`) elenca i temi con le varianti di grafia unificate, il numero di testi, la pagina e, per 208 temi, l'identificativo Wikidata controllato a mano.
+
+I **link esterni** (`link-esterni.csv`, `.json`) elencano i 3.904 indirizzi di altri siti citati negli articoli, con la data della prima citazione e la copia della Wayback Machine più vicina a quella data: 3.230 hanno una copia, 578 no, 96 non sono verificabili (per lo più rimandi di Google). Negli articoli i link puntano alla copia, con l'indirizzo originale accanto.
 
 Il **manifesto di integrità** (`manifesto-integrita.csv` e `SHA256SUMS` nella radice) contiene l'impronta SHA-256 di ogni file. Verifica: `shasum -a 256 -c SHA256SUMS`. Il pacchetto depositato su Zenodo è in formato BagIt 1.0 (`sviluppo/crea_bag.py`).
 

@@ -48,7 +48,7 @@ python3 extract2.py ../scaricato            # menu, rubriche, albero DOCman → 
 ## Passo 4 · Prima generazione del sito
 ```bash
 mkdir -p ../sito/assets
-cp ../sito-repository/assets/{stile.css,sito.js,cerca.js,oggi.js,favicon.svg,apple-touch-icon.png} ../sito/assets/
+cp -R ../sito-repository/assets/{stile.css,sito.js,cerca.js,oggi.js,favicon.svg,apple-touch-icon.png,fonts} ../sito/assets/
 python3 build2.py ../scaricato ../sito
 ```
 Questo copia i documenti in `sito/documenti/file/`, necessari al passo successivo.
@@ -58,11 +58,18 @@ Questo copia i documenti in `sito/documenti/file/`, necessari al passo successiv
 bash converti_documenti.sh ../sito          # → dconv/txt (PDF) e dconv/html (DOC, RTF)
 ```
 
+## Passo 5b · Link esterni (facoltativo, serve internet)
+```bash
+python3 estrai_link.py ../sito             # → link_esterni.json
+python3 cerca_link_wayback.py              # → link_wayback.json (alcune ore; si può interrompere e riprendere)
+```
+I due file sono già nel repository: rilanciarli serve solo per aggiornare la ricerca delle copie d'archivio. Allo stesso modo `autori_proposte.json` e `date_scrittura.json` sono il risultato già calcolato di `autori2.py` e `date2.py`.
+
 ## Passo 6 · Generazione completa
 ```bash
 python3 build2.py ../scaricato ../sito
 ```
-Circa 40 secondi. Al termine stampa `seo pagine …` e `DONE`. Da qui in poi, dopo ogni modifica ai contenuti, basta ripetere questo passo.
+Circa due minuti. Oltre alle pagine, rigenera link esterni, immagini di condivisione, meta tag, catalogo, confronto documentale e manifesto di integrità. Al termine stampa `DONE`. Da qui in poi, dopo ogni modifica ai contenuti, basta ripetere questo passo.
 
 ## Passo 7 · Verificare
 Controllo dei link interni:

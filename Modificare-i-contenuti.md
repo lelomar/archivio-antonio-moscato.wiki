@@ -15,6 +15,11 @@ Le pagine HTML sono **generate**: una correzione fatta a mano in un file HTML fu
 | cambiare la home | `build2.py`, variabile `home` | |
 | cambiare menu e intestazione | `build2.py`, `NAV` e funzione `page()` | la fascia dei crediti **deve restare** (vedi [[Crediti e licenze|Crediti-e-licenze]]) |
 | cambiare titoli, descrizioni e immagini per i social | `seo.py`, `og.py` | |
+| correggere l'autore di un testo | `autori_correzioni.json` | `"id articolo": {"autore": "Nome Cognome", "fonte": "…"}`; prevale sull'attribuzione automatica, che diventa *verificata* |
+| correggere una data di scrittura | `date_correzioni.json` | `"id articolo": {"etichetta": "nel gennaio 2004", "indizio": "frase del testo da cui si ricava"}` |
+| collegare un tema a Wikidata | `temi_wikidata.json` | `"nome del tema": {"id": "Q…", "desc": "…"}` |
+| modificare criteri di edizione o biografia | `criteri.html`, `biografia.html` | |
+| registrare una modifica | `CHANGELOG.md` nella cartella del sito, sezione «Non ancora pubblicato» | compare anche nella pagina del progetto |
 | aggiungere un documento ritrovato | vedi [[Aggiungere un documento ritrovato|Aggiungere-un-documento-ritrovato]] | |
 
 ## Esempio: unire due temi

@@ -27,12 +27,15 @@ e apri http://localhost:8000.
 | --- | --- |
 | **Home** | ultimi testi, rubriche, temi ricorrenti, istogramma per anno, Accadde oggi |
 | **Rubriche** | le categorie originali del sito: *All'ordine del giorno… i commenti a caldo*, *Ipocrisie e dimenticanze*, *Imperialismi*, *Il dibattito sul "socialismo reale"*, *Medio Oriente*, *L'America Latina*, *Actualidad latinoamericana*, *Archivio Newsletter* e altre |
-| **Temi** | 732 persone, paesi, partiti e questioni, ricavati dalle parole chiave che Moscato assegnava agli articoli |
+| **Temi** | 721 persone, paesi, partiti e questioni, ricavati dalle parole chiave che Moscato assegnava agli articoli |
 | **I grandi nodi del Novecento** | saggi e documenti (PDF, DOC, RTF) con pagina di lettura nel browser |
 | **Cronologia** | tutti i testi anno per anno e mese per mese |
 | **Accadde oggi** | i testi pubblicati in un dato giorno dell'anno, con un pulsante per copiarli sui social |
 | **Ricerca** | ricerca a testo pieno con filtri |
-| **Il progetto** | perché esiste questo archivio, come è stato fatto, cosa manca |
+| **Autori** | chi ha scritto i testi: Moscato e gli altri autori che ospitava, con le attribuzioni ancora da verificare |
+| **Antonio Moscato** | la biografia, l'elenco delle opere e le fonti |
+| **Criteri di edizione** | come sono stati trattati i testi: cosa è stato tolto, cosa non è stato toccato |
+| **Il progetto** | perché esiste questo archivio, come è stato fatto, cosa manca, il design, il registro delle versioni |
 
 ## Usare la ricerca
 - Scrivi una o più parole: trova i testi che le contengono **tutte**. Maiuscole e accenti non contano.
@@ -54,6 +57,18 @@ La ricerca si può aprire già compilata con un link:
 | `cerca.html#q=Cuba&lang=es&ord=new` | "Cuba", testi in spagnolo, i più recenti prima |
 
 Parametri: `q` (testo), `dove` (`tit` per titoli e temi), `ord` (`new`, `old`), `y1` e `y2` (anni), `cat` (id rubrica, `doc` per i documenti; più valori separati da `|`), `lang` (`it`, `es`), `tema` (uno o più temi separati da `|`), `p` (pagina).
+
+## Leggere un articolo
+In cima a ogni articolo ci sono la rubrica, la **data di pubblicazione sul sito** e l'**autore**. Quando l'autore non è certo lo si dice: «attribuzione da verificare» per i nomi trovati dal programma ma non confermati, «presunto» per i testi senza firma attribuiti a Moscato perché pubblicati sul suo sito. Se Moscato ha introdotto o commentato il testo di un altro autore, la riga lo segnala. Per i testi scritti prima della pubblicazione c'è anche la **data di scrittura**, con la frase del testo da cui è ricavata.
+
+Le **note** si aprono in un riquadro sopra il testo, senza perdere il segno. I **link interni** portano alle pagine dell'archivio. I **link a siti esterni** aprono la copia della Wayback Machine salvata nei giorni in cui Moscato li citava: passandoci sopra si vede la data della copia, e il piccolo **«orig.»** accanto porta all'indirizzo originale, che spesso oggi non funziona più. I link di cui non esiste alcuna copia restano all'indirizzo originale e sono segnati **«non archiviato»**.
+
+In fondo all'articolo:
+- la **scheda d'archivio**: identificativo, indirizzo sul vecchio sito, copia della Wayback Machine da cui il testo è stato ricostruito;
+- **come citare**: la citazione pronta, in italiano e in formato APA, con il pulsante per copiarla;
+- **segnala una correzione**: un modulo su GitHub o un'email già compilata con l'indirizzo dell'articolo, per correggere autore, data o altro.
+
+Ogni pagina si stampa pulita, senza menu e pulsanti (Cmd/Ctrl+P).
 
 ## Accadde oggi
 La pagina `accadde-oggi.html` mostra cosa Moscato pubblicava in quel giorno dell'anno, dal 2009 al 2021. Ogni giorno dell'anno ha almeno un testo. Il pulsante **«Copia per i social»** prepara una riga pronta da incollare, con il link. Si può aprire su un giorno preciso: `accadde-oggi.html#10-26`.
