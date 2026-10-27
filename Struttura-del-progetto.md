@@ -6,7 +6,7 @@ Il repository **è il sito**: la cartella principale viene pubblicata così com'
 index.html              home
 progetto.html           presentazione, documenti mancanti, codice e licenze
 attualita.html          le rubriche
-temi.html               indice dei temi            → temi/<slug>.html   (721 pagine)
+temi.html               indice dei temi            → temi/<slug>.html   (713 pagine)
 anni.html               cronologia                 → anni/<anno>.html
 accadde-oggi.html       Accadde oggi
 cerca.html              ricerca a testo pieno
@@ -58,12 +58,18 @@ SHA256SUMS              impronte SHA-256 di tutti i file
 | `link_archivio.py` | riscrive i link esterni degli articoli verso le copie della Wayback Machine e scrive `dati/link-esterni.*` |
 | `og.py`, `seo.py` | immagini di condivisione, meta tag, dati strutturati, Google Scholar, sitemap |
 | `catalogo.py` | catalogo in CSV, JSON e Dublin Core |
+| `provenienza.py` | provenienza a livelli (originale, cattura, testo, edizione, interventi): `dati/provenienza.*`, `dati/eventi.csv` |
+| `verifica_conteggi.py` | controlla che i testi descrittivi riportino i numeri di `dati/conteggi.json` |
 | `confronto.py`, `verifica_wayback.py` | confronto con le pagine originali, sul disco e online |
 | `integrita.py`, `crea_bag.py` | impronte SHA-256 e pacchetto BagIt |
 | `autori2.py`, `date2.py` | analisi che hanno prodotto `autori_proposte.json` e `date_scrittura.json` |
 | `estrai_link.py`, `cerca_link_wayback.py` | elenco dei link esterni e ricerca delle loro copie d'archivio (`link_esterni.json`, `link_wayback.json`) |
 | `autori_correzioni.json`, `date_correzioni.json` | correzioni approvate, che prevalgono sui risultati automatici |
 | `temi_alias.json`, `temi_wikidata.json` | varianti di grafia dei temi e collegamenti a Wikidata |
+| `crea_classificazione.py` → `temi_classificazione.json` | classificazione curata del vocabolario: unificazioni, divisioni, voci ambigue, tipo di ogni entità |
+| `temi_identificativi.json` | VIAF, SBN e GeoNames delle entità collegate a Wikidata |
+| `contesto_nomi.py` | verifica contestuale: per un cognome usato da solo, quali nomi completi compaiono nei testi così etichettati |
+| `vocabolario.py` | vocabolario a due livelli: `dati/vocabolario-temi.*`, `dati/parole-chiave-originali.csv`, `dati/vocabolario-da-verificare.csv`, SKOS |
 | `progetto.html`, `criteri.html`, `biografia.html` | testi delle pagine omonime |
 
 ## Principi

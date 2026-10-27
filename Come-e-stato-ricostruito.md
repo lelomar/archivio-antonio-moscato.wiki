@@ -18,15 +18,15 @@ Gli indirizzi con parametri (`index.php?option=…&id=…`) vengono salvati dal 
 Rifacendo lo stesso calcolo per ognuna delle 56.351 righe dell'indice delle catture (`.cdx.json`), ogni file è stato ricollegato al suo indirizzo originale: **12.603 file su 12.705**. Da quel momento era possibile sapere che `index__q945637638b1b.php` era l'articolo 1871, *I maestri del terrorismo*.
 
 ## 4. L'estrazione (`extract.py`, `extract2.py`)
-- **Articoli Joomla**: dal blocco `.contentheading` (titolo e link con l'id), `.createdate` (data in italiano, convertita in ISO) e `.article-content` (testo). Di ogni articolo esistevano più copie (pagina intera, versione stampabile, PDF generato): è stata scelta la più completa. Risultato: **2.931 articoli**.
+- **Articoli Joomla**: dal blocco `.contentheading` (titolo e link con l'id), `.createdate` (data in italiano, convertita in ISO) e `.article-content` (testo). Di ogni articolo esistevano più copie (pagina intera, versione stampabile, PDF generato): è stata scelta la più completa. Risultato: **2.931 articoli**, uno dei quali (id 2) era la pagina di benvenuto del vecchio sito ed è stato escluso subito: ne restano 2.930.
 - **Rubriche e sezioni**: dai menu del sito, con il nome più frequente per ogni categoria.
 - **DOCman**: dalle pagine `cat_view` (albero delle sezioni, titoli, descrizioni, date) e `doc_details`; i file veri da `doc_download`, riconosciuti dai primi byte (`%PDF`, `{\rtf`, `PK`, `D0 CF 11 E0`). Risultato: **247 documenti censiti, 173 recuperati**.
-- **WordPress**: 72 post, di cui 63 già presenti come articoli Joomla. I 10 unici sono stati aggiunti in una rubrica a sé.
+- **WordPress**: 72 post, di cui 62 già presenti come articoli Joomla. I 10 unici sono stati aggiunti in una rubrica a sé: 2.930 + 10 = **2.940 testi**.
 
 ## 5. Il recupero mirato dei documenti mancanti
-Per i 74 documenti senza file, uno script (`recupero/recupera.py`) ha interrogato l'indice delle catture per **tutte** le versioni di ogni link di download e per la cartella `dmdocuments/`, provando fino a dieci copie per documento. Ne sono emersi **altri 7**. Per gli altri l'Internet Archive non aveva mai salvato il file, solo la pagina che lo linkava. Di questi, 11 erano link a video esterni: restano **56 documenti mancanti**.
+Per i 74 documenti senza file, uno script (`recupero/recupera.py`) ha interrogato l'indice delle catture per **tutte** le versioni di ogni link di download e per la cartella `dmdocuments/`, provando fino a dieci copie per documento. Ne sono emersi **altri 7**. Uno di questi (gid 273) era però anch'esso troncato al primo megabyte. Per gli altri 67 l'Internet Archive non aveva mai salvato il file, solo la pagina che lo linkava. Di questi, 11 erano link a video e audio esterni: restano **56 documenti mancanti**. Il conto completo: 173 + 7 = **180 documenti nell'archivio**, di cui 170 integri e 10 incompleti; 56 + 11 = **67 assenti**; in tutto 247.
 
-**Dieci file** recuperati pesano esattamente 1.048.576 byte: sono stati troncati al primo megabyte al momento dell'archiviazione. Non si sono potuti riparare e sono segnalati come incompleti.
+**Dieci file** recuperati (nove nella prima ricostruzione, uno nel recupero mirato) pesano esattamente 1.048.576 byte: sono stati troncati al primo megabyte al momento dell'archiviazione. Non si sono potuti riparare e sono segnalati come incompleti. Nel catalogo lo stato del file (integro, incompleto, mancante, audio/video) e il modo del recupero (prima ricostruzione, recupero mirato) sono due campi distinti.
 
 ## 6. La pulizia dell'HTML (`build.py`)
 - rimossi script, moduli di condivisione (AddThis, Tweet), iframe dei social; i video incorporati diventano link;
@@ -49,6 +49,6 @@ Dopo ogni ricostruzione: controllo di tutti i link interni (zero rotti su circa 
 Il lavoro tecnico è stato svolto da Leonardo Lomartire con l'assistenza di Claude (Anthropic).
 
 ## 11. Revisione di qualità (26 ottobre 2026)
-Un controllo su tutti i testi ha portato a togliere **12 pagine**: 6 pagine di servizio del vecchio Joomla senza contenuto (ricerca interna, traduttori automatici, accesso, iscrizione alla newsletter) e 6 articoli pubblicati due volte con lo stesso testo. I vecchi indirizzi restano validi e rimandano alla pagina giusta. Sono stati eliminati anche i residui di formattazione di Word visibili nel testo e i pulsanti di condivisione copiati da altri siti. Gli articoli passano così da 2.940 a **2.928**.
+Un controllo su tutti i testi ha portato a togliere **12 pagine**: 6 pagine di servizio del vecchio Joomla senza contenuto (ricerca interna, traduttori automatici, accesso, iscrizione alla newsletter) e 6 articoli pubblicati due volte con lo stesso testo. I vecchi indirizzi restano validi e rimandano alla pagina giusta. Sono stati eliminati anche i residui di formattazione di Word visibili nel testo e i pulsanti di condivisione copiati da altri siti. Gli articoli passano così da 2.940 a **2.928** (in tutto le pagine di servizio escluse sono 7, contando quella di benvenuto).
 
 Contestualmente è stata migliorata l'accessibilità: link «Salta al contenuto», contorno visibile per la navigazione da tastiera, contrasto dei testi secondari portato oltre la soglia WCAG AA (4,5:1), lingua spagnola dichiarata sui 110 articoli in spagnolo, testo alternativo su tutte le immagini, annunci della ricerca per i lettori di schermo, rispetto dell'impostazione «riduci movimento».

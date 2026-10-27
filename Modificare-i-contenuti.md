@@ -4,7 +4,8 @@ Le pagine HTML sono **generate**: una correzione fatta a mano in un file HTML fu
 
 | Voglio… | Dove | Note |
 | --- | --- | --- |
-| unire due temi | `temi_alias.json` → `alias` | `"variante": "forma canonica"`, entrambe minuscole e senza accenti |
+| unire due temi, dividere una parola chiave, classificare un'entità | `crea_classificazione.py` (dizionari `UNISCI`, `DIVIDI`, `AMBIGUE`, liste dei tipi), poi `python3 crea_classificazione.py` | le voci si indicano con l'etichetta dell'indice; le parole chiave originali non si toccano mai |
+| unire due temi (vecchio metodo, ancora valido) | `temi_alias.json` → `alias` | `"variante": "forma canonica"`, entrambe minuscole e senza accenti |
 | cambiare il nome visualizzato di un tema | `temi_alias.json` → `display` | `"forma canonica": "Nome Visualizzato"` |
 | modificare la pagina del progetto | `progetto.html` | HTML; il segnaposto `<!--MANCANTI-->` viene sostituito con le tabelle dei documenti mancanti |
 | cambiare la descrizione di una rubrica | `build2.py`, dizionario `CATDESC` | chiave = id della rubrica |

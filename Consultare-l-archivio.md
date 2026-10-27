@@ -27,7 +27,7 @@ e apri http://localhost:8000.
 | --- | --- |
 | **Home** | ultimi testi, rubriche, temi ricorrenti, istogramma per anno, Accadde oggi |
 | **Rubriche** | le categorie originali del sito: *All'ordine del giorno… i commenti a caldo*, *Ipocrisie e dimenticanze*, *Imperialismi*, *Il dibattito sul "socialismo reale"*, *Medio Oriente*, *L'America Latina*, *Actualidad latinoamericana*, *Archivio Newsletter* e altre |
-| **Temi** | 721 persone, paesi, partiti e questioni, ricavati dalle parole chiave che Moscato assegnava agli articoli |
+| **Temi** | 713 persone, organizzazioni, luoghi, eventi, concetti e pubblicazioni, ricavati dalle parole chiave che Moscato assegnava agli articoli; l’indice si filtra per tipo, e ogni pagina riporta le parole chiave originali da cui il tema deriva |
 | **I grandi nodi del Novecento** | saggi e documenti (PDF, DOC, RTF) con pagina di lettura nel browser |
 | **Cronologia** | tutti i testi anno per anno e mese per mese |
 | **Accadde oggi** | i testi pubblicati in un dato giorno dell'anno, con un pulsante per copiarli sui social |
@@ -74,4 +74,4 @@ Ogni pagina si stampa pulita, senza menu e pulsanti (Cmd/Ctrl+P).
 La pagina `accadde-oggi.html` mostra cosa Moscato pubblicava in quel giorno dell'anno, dal 2009 al 2021. Ogni giorno dell'anno ha almeno un testo. Il pulsante **«Copia per i social»** prepara una riga pronta da incollare, con il link. Si può aprire su un giorno preciso: `accadde-oggi.html#10-26`.
 
 ## Leggere i documenti
-I DOC e gli RTF originali non si aprono nel browser: per questo ogni documento ha una **pagina di lettura** con il testo convertito, e il pulsante per scaricare il file originale. I PDF si sfogliano in una finestra sopra la pagina, con il pulsante di download. Dieci file sono stati salvati dall'Internet Archive solo in parte e sono segnalati come **incompleti**.
+I DOC e gli RTF originali non si aprono nel browser: per questo ogni documento ha una **pagina di lettura** con il testo convertito, e il pulsante per scaricare il file originale. I PDF si sfogliano in una finestra sopra la pagina, con il pulsante di download. Dieci file (dei 180 presenti) sono stati salvati dall'Internet Archive solo in parte e sono segnalati come **incompleti**.
