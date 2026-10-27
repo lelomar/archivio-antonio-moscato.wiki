@@ -23,3 +23,8 @@ Principi da rispettare: nessuna dipendenza esterna, nessun tracciamento, link re
 
 ## Aggiungi il tuo nome
 Ogni contributo va registrato nella sezione «Contributi successivi» di `CREDITI.md`.
+
+
+## Correggere l'autore di un testo
+
+Gli autori degli articoli sono stati ricavati in automatico dalle firme nei testi (`sviluppo/autori2.py`, risultati in `sviluppo/autori_proposte.json`). Circa 480 attribuzioni sono incerte e sono elencate nella pagina [Autori da verificare](https://lelomar.github.io/archivio-antonio-moscato/autori-da-verificare.html). In fondo a ogni articolo ci sono due pulsanti: **Segnala su GitHub** apre il modulo «Correggi l'autore di un testo» già compilato con l'indirizzo dell'articolo; **Scrivi una email** apre un messaggio a lelomar@gmail.com con oggetto «correzione proposta progetto moscato». Le correzioni approvate vanno in `sviluppo/autori_correzioni.json` (`{"<id articolo>": {"autore": "Nome Cognome", "moscato": "introduzione di Antonio Moscato"}}`) e alla costruzione successiva compaiono come attribuzione *verificata*.

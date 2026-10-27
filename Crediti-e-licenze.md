@@ -7,7 +7,7 @@ Recupero dall'Internet Archive, ricostruzione, cura, indici, testi di presentazi
 I testi appartengono ai loro autori e ai loro eredi: **Antonio Moscato** (Roma 1938 – 2026) e gli autori che il suo sito ha ospitato, tra cui Livio Maitan, Ernest Mandel, Pierre Broué, Guillermo Almeyra, Éric Toussaint, Claudio Katz.
 
 ## Come citare l'archivio
-Lomartire, L. (2026). *Movimento operaio – La pagina di Antonio Moscato. Archivio ricostruito (2009-2021)*. Zenodo. https://doi.org/10.5281/zenodo.23670900
+Lomartire, L. (2026). *Movimento operaio. Il sito di Antonio Moscato (2009-2021), ricostruito*. Zenodo. https://doi.org/10.5281/zenodo.23670900
 
 ## Licenze
 | Componente | Cosa comprende | Licenza |
@@ -28,3 +28,8 @@ Il codice si può usare, studiare, modificare e ridistribuire; ciò che ne deriv
 Sono riproposti gratuitamente, senza scopo di lucro, con finalità di documentazione e memoria, come faceva il sito originale. Chi ne detiene i diritti e desidera la rimozione o la correzione di un testo può scrivere a lelomar@gmail.com. **Non è consentito vendere l'archivio o sue parti.**
 
 Testi completi: [`LICENSE`](https://github.com/lelomar/archivio-antonio-moscato/blob/main/LICENSE), [`LICENZA.md`](https://github.com/lelomar/archivio-antonio-moscato/blob/main/LICENZA.md), [`CREDITI.md`](https://github.com/lelomar/archivio-antonio-moscato/blob/main/CREDITI.md).
+
+
+## Grafica e caratteri
+
+La grafica (ottobre 2026) si ispira alla stampa militante a cui Antonio Moscato ha dato decenni di lavoro, da *Bandiera Rossa* a *Critica Comunista*: testata rossa a blocco pieno, titoli in carattere condensato, righe nere fra le rubriche. I caratteri sono Archivo (Omnibus-Type) per titoli e interfaccia e Literata (TypeTogether) per il testo, entrambi con licenza SIL Open Font License 1.1 e inclusi in `assets/fonts/`. Aperto da chiavetta (`file://`), dove Chrome non carica caratteri da file, il sito usa `assets/fonts/caratteri-offline.css`, che li contiene incorporati.

@@ -13,7 +13,7 @@ Quasi. Ci sono tutti gli articoli conservati dall'Internet Archive (2.928) e 180
 Sì, gratuitamente e mantenendo i crediti. Non si può vendere. Vedi [[Crediti e licenze|Crediti-e-licenze]].
 
 **Posso citare un testo in una tesi o in un articolo?**
-Certo. L'archivio nel suo insieme ha un DOI permanente: [10.5281/zenodo.23670900](https://doi.org/10.5281/zenodo.23670900). Indica autore, titolo, data, "Movimento operaio – La pagina di Antonio Moscato, archivio ricostruito da Leonardo Lomartire" e l'indirizzo della pagina. Per i testi più importanti è utile citare anche l'indirizzo originale nella Wayback Machine, presente in fondo a ogni articolo.
+Certo. L'archivio nel suo insieme ha un DOI permanente: [10.5281/zenodo.23670900](https://doi.org/10.5281/zenodo.23670900). Indica autore, titolo, data, "Movimento operaio. Il sito di Antonio Moscato (2009–2021), ricostruito", a cura di Leonardo Lomartire e l'indirizzo della pagina. Per i testi più importanti è utile citare anche l'indirizzo originale nella Wayback Machine, presente in fondo a ogni articolo.
 
 **Perché alcuni link portano alla Wayback Machine?**
 Sono link a pagine del vecchio sito che l'Internet Archive non aveva salvato in modo utilizzabile, o a siti esterni. Sono segnati con ↗ e richiedono una connessione.

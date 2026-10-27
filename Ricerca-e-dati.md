@@ -35,3 +35,16 @@ Le chiavi sono gli id degli articoli e `d<gid>` per i documenti. Vengono caricat
 
 ## Le pagine generate
 Le pagine HTML non dipendono da questi file, tranne home (Accadde oggi, «un testo a caso»), ricerca e Accadde oggi. Tutto il resto funziona anche con JavaScript disattivato.
+
+
+## Dati e verifiche
+
+La cartella [`dati/`](https://github.com/lelomar/archivio-antonio-moscato/tree/main/dati) contiene tre strumenti per controllare l'archivio, rigenerati a ogni costruzione (`sviluppo/catalogo.py`, `sviluppo/integrita.py`, `sviluppo/confronto.py`).
+
+Il **catalogo** (`catalogo-articoli.csv`, `catalogo-documenti.csv`, `catalogo.json`, `catalogo-dc.xml`) descrive ogni testo e documento: titolo, autore, data, rubrica, lingua, temi, indirizzo originale e copia della Wayback Machine di provenienza; per i documenti anche lo stato di recupero.
+
+Il **manifesto di integrità** (`manifesto-integrita.csv` e `SHA256SUMS` nella radice) contiene l'impronta SHA-256 di ogni file. Verifica: `shasum -a 256 -c SHA256SUMS`. Il pacchetto depositato su Zenodo è in formato BagIt 1.0 (`sviluppo/crea_bag.py`).
+
+Il **confronto documentale** (`confronto-wayback.md`, `.csv`, `.json`) mette a confronto 200 testi scelti a caso, stratificati per anno con seme fisso 1938, con le pagine originali della Wayback Machine. Il controllo sulle copie online si lancia con `python3 sviluppo/verifica_wayback.py`.
+
+Ogni pagina di articolo e documento contiene inoltre i meta tag `citation_*` (titolo, autore, data, lingua, PDF) letti da Google Scholar.
