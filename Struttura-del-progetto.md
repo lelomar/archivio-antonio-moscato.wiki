@@ -14,7 +14,7 @@ autori.html             gli autori dei testi
 autori-da-verificare.html  attribuzioni incerte, raggruppate per autore proposto
 biografia.html          Antonio Moscato: biografia, opere, fonti
 criteri.html            criteri di edizione
-articoli/<id>.html      un articolo per pagina      (2.928 pagine)
+articoli/<id>.html      un articolo per pagina      (2.929 pagine)
 categorie/c<id>.html    una pagina per rubrica
 documenti/
   index.html            I grandi nodi del Novecento

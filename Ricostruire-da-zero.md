@@ -85,7 +85,7 @@ for dp,dn,fn in os.walk('.'):
             for h in re.findall(r'(?:href|src)="([^"]+)"',s):
                 h=html.unescape(h)
                 if re.match(r'^(https?:|//|mailto:|tel:|#|data:)',h): continue
-                if not os.path.exists(os.path.normpath(os.path.join(dp,h.split('#')[0]))): bad+=1; print(f,h)
+                if not os.path.exists(os.path.normpath(os.path.join(dp,re.split(r'[#?]',h)[0]))): bad+=1; print(f,h)
 print('link rotti:',bad)
 PY
 ```
