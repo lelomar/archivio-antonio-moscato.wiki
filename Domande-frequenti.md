@@ -7,7 +7,7 @@ Storico del movimento operaio, nato a Roma nel 1938 e morto il 24 ottobre 2026. 
 Era ospitato gratuitamente su Altervista, che lo ha messo in archivio per inattività. I contenuti erano raggiungibili solo dal titolare dell'account.
 
 **Questo archivio è completo?**
-Quasi. Ci sono tutti gli articoli conservati dall'Internet Archive (2.929). Dei 247 documenti, 180 sono nell'archivio: 170 integri e 10 incompleti, perché l'archiviazione li ha troncati al primo megabyte. Gli altri 67 mancano: 56 testi che l'Internet Archive non ha mai salvato e 11 collegamenti a video e audio esterni. Vedi [[Documenti mancanti|Documenti-mancanti]]; i numeri aggiornati sono sempre in [`dati/conteggi.json`](https://github.com/lelomar/archivio-antonio-moscato/blob/main/dati/conteggi.json).
+Quasi. Ci sono tutti gli articoli conservati dall'Internet Archive (2.929). Dei 247 documenti, 182 sono nell'archivio: 170 integri, 10 incompleti, perché l'archiviazione li ha troncati al primo megabyte, e 2 ritrovati grazie ai lettori, in copie dello stesso testo che non sono il file originale del sito. Gli altri 65 mancano: 54 testi che l'Internet Archive non ha mai salvato e 11 collegamenti a video e audio esterni. Vedi [[Documenti mancanti|Documenti-mancanti]]; i numeri aggiornati sono sempre in [`dati/conteggi.json`](https://github.com/lelomar/archivio-antonio-moscato/blob/main/dati/conteggi.json).
 
 **Posso copiarlo, stamparlo, regalarlo?**
 Sì, gratuitamente e mantenendo i crediti. Non si può vendere. Vedi [[Crediti e licenze|Crediti-e-licenze]].

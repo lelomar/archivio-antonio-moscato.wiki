@@ -8,7 +8,18 @@ Ogni documento ha anche una **scheda su GitHub**, raccolte nella lavagna [Caccia
 
 L'elenco sempre aggiornato è anche nella [pagina del progetto](https://lelomar.github.io/archivio-antonio-moscato/progetto.html#mancanti).
 
-## 56 documenti mai salvati
+## Ritrovati grazie ai lettori
+
+Due documenti dell'elenco sono tornati nell'archivio dalla versione 1.2.2, grazie a Silvio, che ne ha allegato una copia alle schede su GitHub il 5 novembre 2026. Non sono i file scaricabili dal sito originale, che restano perduti, ma copie dello stesso testo: per questo l'archivio le segna come «ritrovato (copia fornita da un collaboratore)» e non come integre, e ne conserva l'impronta SHA-256.
+
+| Documento | Copia ricevuta | Scheda |
+| --- | --- | --- |
+| Ernest Mandel - Introduzione al marxismo | scansione dell'edizione Datanews, Roma 1998 (128 pagine) | [#38](https://github.com/lelomar/archivio-antonio-moscato/issues/38) |
+| Maitan - Al termine di una lunga marcia dal PCI al PDS | scansione dell'edizione coop. Massari, Roma 1990 (62 pagine) | [#44](https://github.com/lelomar/archivio-antonio-moscato/issues/44) |
+
+Di *Vite parallele Castro-Chavez* (gid 61) Silvio ha segnalato la pubblicazione su *Limes*, consultabile solo in abbonamento: il riferimento è ora nella scheda, ma il file resta mancante.
+
+## 54 documenti mai salvati
 
 | Titolo | File originale | Pubblicato | gid |
 | --- | --- | --- | --- |
@@ -40,7 +51,7 @@ L'elenco sempre aggiornato è anche nella [pagina del progetto](https://lelomar.
 | Rivoluzione bolivariana 2006 | Rivoluzione bolivariana 2006.rtf | 22/06/2009 | 59 |
 | Rivoluzioni in AL 2000 | Rivoluzioni in AL 2000.rtf | 22/06/2009 | 58 |
 | Venezuela a un bivio | Toussaint-Venezuela....rtf | 27/12/2009 | 153 |
-| Vite parallele Castro-Chavez | Vite parallele Castro-Chavez.rtf | 22/06/2009 | 61 |
+| Vite parallele Castro-Chavez (pubblicato su *Limes*, solo in abbonamento) | Vite parallele Castro-Chavez.rtf | 22/06/2009 | 61 |
 | PCI al governo '44 - '47 | PCI al governo '44 '47.pdf | 17/12/2009 | 152 |
 | Andrés Nin e la rivoluzione spagnola | Andrés Nin e la rivoluzione spagnola.DOC | 22/06/2009 | 24 |
 | Dittatura del proletariato | Dittatura del proletariato e democrazia socialista.pdf | 02/03/2010 | 162 |
@@ -49,13 +60,11 @@ L'elenco sempre aggiornato è anche nella [pagina del progetto](https://lelomar.
 | Polonia 2. Perché il cattolicesimo è così forte | cap.2.rtf | 31/07/2009 | 95 |
 | Jugoslavia, Cina, Cuba: cos'hanno in comune? | Scismi ecc..rtf | 29/06/2009 | 131 |
 | Conquiste operaie | — | 08/07/2010 | 182 |
-| Ernest Mandel - Introduzione al marxismo | Mandel - Introduzione al marxismo TOT.pdf | 19/02/2012 | 221 |
 | Ernest Mandel. La formazione del pensiero economico di Karl Marx | Ernest Mandel - La formazione del pensiero economico di Karl Marx.pdf | 04/02/2012 | 219 |
 | Fascismo vecchio e nuovo | — | 28/07/2014 | 143 |
 | Il vicolo cieco. Trionfo, involuzione e tragedia del movimento comunista | — | 29/07/2014 | 16 |
 | La questione nazionale in Urss | La questione nazionale in Urss.pdf | 09/04/2010 | 164 |
 | Maitan  - Anticapitalismo | Maitan, Anticapitalismo e Comunismo.pdf | 10/12/2009 | 148 |
-| Maitan - Al termine di una lunga marcia dal PCI al PDS | Maitan - Alla fine.pdf | 05/11/2011 | 212 |
 | Maitan - Attualità di Lenin | — | 12/10/2010 | 192 |
 | Maitan - Classi sociali | — | 11/10/2010 | 191 |
 | Maitan, crisi del '29 | Maitan Crisi Del '29.pdf | 11/12/2009 | 149 |
