@@ -14,7 +14,7 @@ Il sito originale, `antoniomoscato.altervista.org` (2009–2021), è stato disat
 | | |
 | --- | --- |
 | Articoli | 2.929 (2009–2021), in italiano e spagnolo |
-| Documenti | 182 su 247 (*I grandi nodi del Novecento*): 170 integri, 10 incompleti, 2 copie fornite dai lettori; mancano 54 testi mai salvati e 11 video o audio esterni |
+| Documenti | 182 su 247 (*I grandi nodi del Novecento*): 171 integri, 9 incompleti, 2 copie fornite dai lettori; mancano 54 testi mai salvati e 11 video o audio esterni |
 | Temi | 713 con una pagina, 2.948 voci nel vocabolario, classificate per tipo; 208 collegate a Wikidata |
 | Pagine | circa 3.900 |
 | Peso | circa 170 MB |
@@ -24,7 +24,7 @@ Il sito originale, `antoniomoscato.altervista.org` (2009–2021), è stato disat
 - [[Domande frequenti|Domande-frequenti]]
 
 ## Per chi vuole aiutare
-- [[Documenti mancanti|Documenti-mancanti]] – i 56 testi da ritrovare e i 10 incompleti · [lavagna della caccia ai documenti](https://github.com/users/lelomar/projects/2)
+- [[Documenti mancanti|Documenti-mancanti]] – i 54 testi da ritrovare e i 9 incompleti · [lavagna della caccia ai documenti](https://github.com/users/lelomar/projects/2)
 - [[Aggiungere un documento ritrovato|Aggiungere-un-documento-ritrovato]]
 - [[Contribuire|Contribuire]]
 

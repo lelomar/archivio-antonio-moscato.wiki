@@ -19,6 +19,8 @@ Due documenti dell'elenco sono tornati nell'archivio dalla versione 1.2.2, grazi
 
 Di *Vite parallele Castro-Chavez* (gid 61) Silvio ha segnalato la pubblicazione su *Limes*, consultabile solo in abbonamento: il riferimento è ora nella scheda, ma il file resta mancante.
 
+Un documento incompleto è stato completato nella stessa occasione: della *Revista R* di febbraio 2013 (gid 248) la Wayback Machine aveva solo il primo megabyte; il file intero è stato trovato in rete, e i suoi primi 1.048.576 byte coincidono con la copia troncata, quindi è proprio lo stesso file.
+
 ## 54 documenti mai salvati
 
 | Titolo | File originale | Pubblicato | gid |
@@ -78,12 +80,11 @@ Di *Vite parallele Castro-Chavez* (gid 61) Silvio ha segnalato la pubblicazione 
 | Balcani 8 | Balcani 8.rtf | 22/06/2009 | 44 |
 | Balcani1 | Balcani1.rtf | 22/06/2009 | 37 |
 
-## 10 documenti incompleti
+## 9 documenti incompleti
 Recuperati solo in parte: l'archiviazione li ha troncati al primo megabyte (1.048.576 byte) e non si aprono, o si aprono a metà.
 
 | Titolo | File originale | Pubblicato | gid |
 | --- | --- | --- | --- |
-| Ecuador Revista R febrero 2013 | Ecuador Revista R febrero 2013.pdf | 12/02/2013 | 248 |
 | Kohan: cultura, ideologia y revolución | Kohan - cultura, ideologia y revolución.pdf | 08/10/2015 | 273 |
 | R4 Ecuador | R4 Ecuador.pdf | 01/10/2010 | 190 |
 | Hacer Revolución en la Cuba de hoy | Hacer Revolución en la Cuba de hoy.rtf | 09/08/2011 | 205 |
